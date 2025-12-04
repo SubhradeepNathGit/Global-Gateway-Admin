@@ -1,0 +1,17 @@
+@import "tailwindcss";
+/* Custom tokens */
+:root{
+  --glass: rgba(255,255,255,0.04);
+  --glass-strong: rgba(255,255,255,0.06);
+}
+
+/* App background tweaks */
+html, body, #root {
+  height: 100%;
+}
+
+/* Small glass card helper */
+.bg-glass {
+  background: linear-gradient(180deg, rgba(255,255,255,0.025), rgba(255,255,255,0.015));
+  backdrop-filter: blur(8px);
+}
